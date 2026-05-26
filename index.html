@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAVEN — Luxury Real Estate</title>
+  <link rel="stylesheet" href="realestate.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">HAVEN</div>
+    <ul class="nav-links">
+      <li><a href="#listings">Properties</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta">Book Viewing</button>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#listings">Properties</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Curated Luxury Properties</p>
+      <h1>Find Where<br><em>Elegance</em><br>Meets Home</h1>
+      <p class="hero-sub">We connect discerning clients with the world's most extraordinary residences — from clifftop villas to penthouse sanctuaries.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="document.getElementById('listings').scrollIntoView({behavior:'smooth'})">Explore Properties</button>
+        <button class="btn-ghost">▶ Watch Film</button>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="stat-num" data-target="12">0</div><div class="stat-label">Years Active</div></div>
+      <div class="stat"><div class="stat-num" data-target="840">0</div><div class="stat-label">Properties Sold</div></div>
+      <div class="stat"><div class="stat-num" data-target="98">0</div><div class="stat-label">% Satisfaction</div></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-bar">
+    <div class="marquee-inner">
+      <span>Luxury Villas</span><span>·</span>
+      <span>Penthouse Suites</span><span>·</span>
+      <span>Beachfront Estates</span><span>·</span>
+      <span>City Residences</span><span>·</span>
+      <span>Private Islands</span><span>·</span>
+      <span>Mountain Retreats</span><span>·</span>
+      <span>Luxury Villas</span><span>·</span>
+      <span>Penthouse Suites</span><span>·</span>
+      <span>Beachfront Estates</span><span>·</span>
+      <span>City Residences</span><span>·</span>
+      <span>Private Islands</span><span>·</span>
+      <span>Mountain Retreats</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- SEARCH BAR -->
+  <section class="search-section">
+    <div class="search-box">
+      <div class="search-field">
+        <label>Location</label>
+        <select>
+          <option>All Locations</option>
+          <option>Malibu, CA</option>
+          <option>New York, NY</option>
+          <option>Miami, FL</option>
+        </select>
+      </div>
+      <div class="search-divider"></div>
+      <div class="search-field">
+        <label>Property Type</label>
+        <select>
+          <option>All Types</option>
+          <option>Villa</option>
+          <option>Penthouse</option>
+          <option>Estate</option>
+        </select>
+      </div>
+      <div class="search-divider"></div>
+      <div class="search-field">
+        <label>Budget</label>
+        <select>
+          <option>Any Price</option>
+          <option>$1M – $5M</option>
+          <option>$5M – $10M</option>
+          <option>$10M+</option>
+        </select>
+      </div>
+      <button class="search-btn">Search</button>
+    </div>
+  </section>
+
+  <!-- LISTINGS -->
+  <section class="listings" id="listings">
+    <div class="section-header">
+      <h2 class="section-title">Featured <em>Listings</em></h2>
+      <a href="#" class="section-link">View All Properties →</a>
+    </div>
+    <div class="cards-grid" id="cardsGrid">
+      <!-- Cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-img-wrap">
+      <div class="about-img"></div>
+      <div class="about-accent"></div>
+    </div>
+    <div class="about-text">
+      <p class="about-tag">Why Choose Haven</p>
+      <h2>Beyond the Ordinary Standard of Living</h2>
+      <p>Haven isn't just a real estate firm — it's a lifestyle curator. We handpick properties that meet our strict standards of architecture, location, and exclusivity.</p>
+      <p>Our team of seasoned agents brings decades of combined experience and an unmatched network of global connections.</p>
+      <div class="about-features">
+        <div class="feat-item"><div class="feat-dot"></div><p>Off-market access to exclusive listings worldwide</p></div>
+        <div class="feat-item"><div class="feat-dot"></div><p>Dedicated agent assigned to your search</p></div>
+        <div class="feat-item"><div class="feat-dot"></div><p>Concierge-level home buying experience</p></div>
+        <div class="feat-item"><div class="feat-dot"></div><p>Legal & financial advisory included</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <p class="about-tag" style="text-align:center;">Get In Touch</p>
+    <h2 class="section-title" style="text-align:center;margin-bottom:2.5rem;">Ready to Find Your <em>Dream Home?</em></h2>
+    <form class="contact-form" id="contactForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="fname" placeholder="John Doe" />
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="femail" placeholder="john@email.com" />
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea id="fmessage" rows="4" placeholder="Tell us what you're looking for..."></textarea>
+      </div>
+      <button type="submit" class="btn-primary">Send Message</button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">HAVEN</div>
+    <p class="footer-copy">© 2025 Haven Luxury Real Estate. All rights reserved.</p>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="realestate.js"></script>
+</body>
+</html>
